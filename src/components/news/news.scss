@@ -1,0 +1,96 @@
+@use "../../styles/scss/_variables" as v;
+
+.news {
+  padding: 2rem 1.5rem;
+  background-color: #fff;
+  font-family: "Segoe UI", monospace;
+
+
+  @media (min-width: 1024px) {
+    max-width: 120rem;
+    margin: 0 auto;
+  }
+
+  &__title {
+    color: v.$tui-dark-blue;
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    @media (min-width: 1024px) {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem 2rem;
+      max-width: 120rem;
+      margin: 0 auto;
+    }
+  }
+
+  &__card {
+    position: relative;
+    height: 22rem;
+    border-radius: 2.5rem;
+    overflow: hidden;
+    cursor: pointer;
+
+    &::after {
+      background-color: rgba(0, 0, 0, 0.4);
+      content: "";
+      position: absolute;
+      inset: 0;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    transition: transform 0.5s ease;
+  }
+
+  &__card:hover &__img {
+    transform: scale(1.05);
+  }
+
+  &__content {
+    position: absolute;
+    bottom: 1rem;
+    left: 2rem;
+    right: 2rem;
+    z-index: 2;
+    color: #fff;
+  }
+
+  &__card-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.8rem;
+    line-height: 1.2;
+  }
+
+  &__card-text {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+
+  }
+
+  .more{
+    font-size: 1.2rem;
+    color: v.$tui-dark-blue;
+    cursor: pointer;
+  }
+}

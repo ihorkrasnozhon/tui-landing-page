@@ -1,0 +1,117 @@
+@use "../../styles/scss/_variables" as v;
+
+.contact {
+  padding: 2.5rem 1.5rem 3rem;
+  background-color: v.$tui-dark-blue;
+  color: #fff;
+
+  &__container{
+    margin: 0 auto;
+    max-width: 1200px;
+  }
+
+  &__title {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 0;
+    margin-bottom: 3rem;
+
+    @media (min-width: 1024px) {
+      text-align: left;
+    }
+
+  }
+
+  &__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    @media (min-width: 768px) {
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    @media (min-width: 1024px) {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: stretch;
+      margin: 0;
+      gap: 2rem;
+    }
+  }
+
+  &__item {
+    margin-bottom: 1.5rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    @media (min-width: 768px) {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      flex: 0 1 calc(50% - 2rem)
+    }
+
+    @media (min-width: 1024px) {
+      flex: 1;
+      display: flex;
+      text-align: left;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-bottom: 0;
+    }
+
+  }
+
+  &__info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  &__icon {
+    width: 3.8rem;
+    height: auto;
+    flex-shrink: 0;
+    filter: brightness(0) invert(1);
+  }
+
+  &__name {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin: 0;
+    margin-bottom: 0.4rem;
+  }
+
+  &__hours {
+    font-size: 1.3rem;
+    opacity: 0.9;
+    margin: 0;
+  }
+
+  .tui-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 4rem;
+    background-color: v.$tui-sky-blue;
+    color: v.$tui-dark-blue;
+    text-decoration: none;
+    font-size: 1.6rem;
+    transition: background-color 0.2s;
+
+    &:hover {
+      background-color: #fff;
+    }
+  }
+}

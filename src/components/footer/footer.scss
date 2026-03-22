@@ -1,0 +1,98 @@
+@use "../../styles/scss/_variables" as v;
+
+.footer {
+  padding: 3rem 1.5rem;
+  background-color: #fff;
+  color: v.$tui-dark-blue;
+
+  &__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+
+    @media (min-width: 768px) {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 1024px) {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: left;
+    }
+  }
+
+  &__section {
+    margin-bottom: 2rem;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 7600;
+    margin-bottom: 1.5rem;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 0.8rem;
+    row-gap: 0.5rem;
+
+    a {
+      text-decoration: none;
+      color: v.$tui-link-blue;
+      font-size: 1.4rem;
+      line-height: 1.6;
+      display: flex;
+      align-items: center;
+
+      &:not(:last-child)::after {
+        content: "•";
+        margin-left: 0.8rem;
+        color: v.$tui-dark-blue;
+        font-weight: bold;
+
+        @media (min-width: 1024px) {
+          display: none;
+        }
+      }
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &__icons {
+    display: flex;
+    gap: 1.2rem;
+    margin-top: 1.5rem;
+  }
+
+  &__social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s;
+
+    img {
+      width: 4rem;
+      height: auto;
+
+      @media (min-width: 768px) {
+        width: 4.5rem;
+
+      }
+    }
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+}

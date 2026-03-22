@@ -1,0 +1,25 @@
+@use "../../styles/scss/_variables" as v;
+
+.my-tui-promo {
+  background-color: #fff;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 0 auto;
+    max-width: 120rem;
+
+    @media (min-width: 1024px) {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      align-items: stretch;
+    }
+  }
+
+  &__banner {
+    width: 100%;
+  }
+
+}

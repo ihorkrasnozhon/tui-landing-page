@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TUI</title>
+
+  <meta name="description" content="Верстка копии сайта TUI">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../icon.png">
+
+  <meta name="theme-color" content="#fafafa">
+</head>
+
+<body>
+<!--TODO burger menu on mobile-->
+<%= require('html-loader!./components/header/header.html').default %>
+
+<!--TODO filter dropboxes on mobile-->
+<%= require('html-loader!./components/filter/filter.html').default %>
+
+<section class="hero-grid">
+  <div class="hero-grid__container">
+    <%= require('html-loader!./components/carousel/carousel.html').default %>
+    <div class="hero-grid__side hero-grid__side--img">
+      <img src="<%= require('./images/banners/app.jpg') %>" alt="Promo">
+    </div>
+    <div class="hero-grid__side hero-grid__side--component">
+      <%= require('html-loader!./components/carousel/registered/registered.html').default %>
+    </div>
+  </div>
+</section>
+
+
+<%= require('html-loader!./components/offers/offers1.html').default %>
+<%= require('html-loader!./components/offers/offers2.html').default %>
+
+<!--5h-->
+<section class="my-tui-promo">
+  <div class="my-tui-promo__container">
+    <!--TODO image scaling-->
+    <%= require('html-loader!./components/divider/divider.html').default %>
+    <%= require('html-loader!./components/my-tui/my-tui.html').default %>
+  </div>
+</section>
+
+<%= require('html-loader!./components/news/news.html').default %>
+<%= require('html-loader!./components/departures/departures.html').default %>
+<%= require('html-loader!./components/links/links.html').default %>
+<%= require('html-loader!./components/app-promo/app-promo.html').default %>
+<%= require('html-loader!./components/newsletter/newsletter.html').default %>
+<%= require('html-loader!./components/contact/contact.html').default %>
+<%= require('html-loader!./components/footer/footer.html').default %>
+<!--5h-->
+<!--tablet version +3h-->
+
+</body>
+
+</html>

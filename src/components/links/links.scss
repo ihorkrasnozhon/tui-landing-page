@@ -1,0 +1,56 @@
+@use "../../styles/scss/_variables" as v;
+
+.seo-links {
+  padding: 3rem 1.5rem;
+  background-color: #fff;
+  border-top: 1px solid v.$tui-light-blue;
+  margin-top: 1rem;
+
+
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+
+    @media (min-width: 1024px) {
+      grid-template-columns: repeat(4, 1fr);
+      max-width: 1170px;
+      margin: 0 auto;
+    }
+  }
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__title {
+    color: v.$tui-dark-blue;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+    margin-bottom: 1.5rem;
+  }
+
+  &__list {
+    list-style: none;
+    padding: 0;
+    li {
+      margin-bottom: 1.2rem;
+
+      a {
+        text-decoration: none;
+        color: v.$tui-link-blue;
+        font-size: 1.6rem;
+        transition: color 0.2s ease;
+        font-weight: 350;
+
+        &:hover {
+          color: v.$tui-dark-blue;
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

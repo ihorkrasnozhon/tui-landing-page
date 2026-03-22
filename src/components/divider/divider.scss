@@ -1,0 +1,23 @@
+.divider-container {
+  width: 100%;
+  padding: 1.5rem 1.5rem 0.5rem;
+
+  @media (min-width: 1024px) {
+    display: flex;
+    height: 100%;
+    align-items: stretch
+  }
+
+  .tui-divider {
+    width: 100%;
+    max-width: 100%;
+    display: block;
+    border-radius: 2rem;
+
+    @media (min-width: 1024px) {
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+  }
+}

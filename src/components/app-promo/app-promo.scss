@@ -1,0 +1,112 @@
+@use "../../styles/scss/_variables" as v;
+
+.app-promo {
+  padding: 0 1.5rem;
+  background-color: #f1fafe;
+
+  &__info{
+    padding-top: 2rem;
+  }
+
+
+  &__container{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    @media (min-width: 768px) {
+      flex-direction: row;
+      justify-content: center;
+      align-items: flex-end;
+      padding-top: 2rem;
+    }
+  }
+
+  &__title {
+    color: v.$tui-dark-blue;
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  &__list {
+    list-style: none;
+    margin-bottom: 3rem;
+    padding: 0;
+    padding-left: 2rem;
+  }
+
+  &__item {
+    position: relative;
+    padding-left: 2.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+    color: v.$tui-dark-blue;
+    line-height: 1.4;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.2rem;
+      width: 2rem;
+      height: 2rem;
+      background-color: #b3d431;
+      mask: url('../../images/icons/tick-svgrepo-com.svg') no-repeat center / contain;
+      -webkit-mask: url('../../images/icons/tick-svgrepo-com.svg') no-repeat center / contain;
+    }
+  }
+
+
+
+  &__buttons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+
+    gap: 1.5rem;
+    width: 100%;
+
+    @media (min-width: 768px) {
+      display: none;
+    }
+  }
+
+  &__qr-wrapper {
+    display: none;
+
+    @media (min-width: 768px) {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+  }
+
+  &__qr-box {
+    img {
+      display: block;
+      padding: 0;
+      margin: 0;
+      width: 25rem;
+      object-fit: contain;
+    }
+  }
+
+  &__btn {
+    display: flex;
+    align-items: center;
+
+    img {
+      width: 100%;
+      height: 10vh;
+      display: block;
+      border-radius: 0.8rem;
+    }
+  }
+}

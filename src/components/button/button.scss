@@ -1,0 +1,20 @@
+@use "../../styles/scss/variables" as v;
+
+
+.tui-button {
+  grid-column: span 2;
+  background-color: v.$tui-red;
+  color: #fff;
+  border: none;
+  height: 3.2rem;
+  border-radius: 2.5rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.3s;
+
+  &:hover {
+    background-color: #b3050f;
+  }
+}
