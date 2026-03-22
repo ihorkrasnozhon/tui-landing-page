@@ -17,9 +17,12 @@
 
 <body>
 <!--TODO burger menu on mobile-->
+
 <%= require('html-loader!./components/header/header.html').default %>
 
+
 <!--TODO filter dropboxes on mobile-->
+<%= require('html-loader!./components/filter/header/filter-header.html').default %>
 <%= require('html-loader!./components/filter/filter.html').default %>
 
 <section class="hero-grid">
@@ -41,7 +44,6 @@
 <!--5h-->
 <section class="my-tui-promo">
   <div class="my-tui-promo__container">
-    <!--TODO image scaling-->
     <%= require('html-loader!./components/divider/divider.html').default %>
     <%= require('html-loader!./components/my-tui/my-tui.html').default %>
   </div>
@@ -56,6 +58,8 @@
 <%= require('html-loader!./components/footer/footer.html').default %>
 <!--5h-->
 <!--tablet version +3h-->
+<!--desktop version +5h-->
+
 
 </body>
 

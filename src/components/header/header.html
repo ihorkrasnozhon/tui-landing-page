@@ -1,22 +1,53 @@
 <header class="header">
   <div class="header__container">
     <div class="header__actions left">
-      <button class="header__icon burger">
+      <button class="header__icon burger ">
         <img src="../../images/icons/burger-menu-svgrepo-com.svg" alt="menu" class="header__icon">
       </button>
       <button class="header__icon logo">
         <img src="../../images/icons/tui-svgrepo-com.svg" alt="logo" class="header__icon logo">
       </button>
+      <span class="logo--title">TUI</span>
     </div>
 
     <div class="header__actions right">
-      <button class="header__icon search">
-        <img src="../../images/icons/search-svgrepo-com.svg" alt="search" class="header__icon">
-      </button>
+      <div class="header__action header__actions--search">
+        <button class="header__icon">
+          <img src="../../images/icons/search-svgrepo-com.svg" alt="search">
+        </button>
+        <input class="header__actions--search search-input" type="text" placeholder="Szukaj">
+
+      </div>
+
+      <div class="header__action header__actions--app">
+        <button class="header__icon">
+          <img src="../../images/icons/smartphone-svgrepo-com.svg" alt="app">
+        </button>
+        <span>Pobierz aplikację</span>
+      </div>
+
       <div class="header__divider"></div>
-      <button class="header__icon phone">
-        <img src="../../images/icons/phone-svgrepo-com.svg" alt="call" class="header__icon">
-      </button>
+
+      <div class="header__action header__actions--phone">
+        <button class="header__icon">
+          <img src="../../images/icons/phone-svgrepo-com.svg" alt="call">
+        </button>
+        <span class="header__actions--favorites">22 270 31 20</span>
+      </div>
+
+      <div class="header__action header__actions--favorites">
+        <button class="header__icon">
+          <img src="../../images/icons/heart-svgrepo-com.svg" alt="favorites">
+        </button>
+        <span>Ulubione</span>
+      </div>
+
+      <div class="header__action header__actions--login">
+        <button class="header__icon">
+          <img src="../../images/icons/user-identity-svgrepo-com.svg" alt="login">
+        </button>
+        <span>Zaloguj się do myTUI</span>
+      </div>
     </div>
   </div>
 </header>

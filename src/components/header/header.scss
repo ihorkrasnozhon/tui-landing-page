@@ -6,6 +6,11 @@
   border-bottom: 0.1rem solid #eee;
   box-sizing: border-box;
 
+  @media (min-width: 1023px) {
+    border-bottom: #fff;
+    height: 6rem;
+  }
+
   &__container {
     height: 100%;
     max-width: 100%;
@@ -14,12 +19,57 @@
     align-items: center;
     justify-content: space-between;
     padding: 0 1.5rem;
+
+    @media (min-width: 1023px) {
+      width: 117rem;
+      margin: 0 auto;
+      border-bottom: #fff;
+    }
+  }
+
+  &__action {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    white-space: nowrap;
+    color: v.$tui-dark-blue;
+    font-size: 1.3rem;
+    font-weight: 500;
   }
 
   &__actions {
     display: flex;
     align-items: center;
     gap: 1.5rem;
+
+    &--search{
+      width: 100%;
+      border-bottom: 1px solid v.$tui-light-blue;
+
+      .search-input {
+        display: none;
+        @media (min-width: 1023px) {
+          display: flex;
+        }
+        &::placeholder {
+          color: v.$tui-dark-blue;
+        }
+        font-size: 1.4rem;
+        border: none;
+        outline: none;
+        background: transparent;
+      }
+    }
+
+    &--app,
+    &--favorites,
+    &--login {
+      display: none;
+
+      @media (min-width: 1024px) {
+        display: flex;
+      }
+    }
   }
 
   &__divider {
@@ -27,7 +77,19 @@
     height: 2.5rem;
     background-color: #1b115c;
     margin: 0 0.5rem;
+
+    @media (min-width: 1023px) {
+      display: none;
+    }
   }
+
+  .burger{
+    display: flex;
+    @media (min-width: 1023px) {
+      display: none;
+    }
+  }
+
 
   &__icon {
     background: none;
@@ -43,11 +105,38 @@
       width: 2.4rem;
       height: 2.4rem;
       object-fit: contain;
+
     }
 
     &.logo img {
       width: 3.5rem;
       height: auto;
+
+      @media (min-width: 1023px) {
+        width: 4rem;
+      }
     }
   }
+
+  .left{
+    @media (min-width: 1023px) {
+      gap: 0;
+    }
+  }
+
+  .logo--title{
+    display: none;
+    color: v.$tui-red;
+    font-size: 2.5rem;
+    font-family: "Marlett", monospace;
+    font-weight: 700;
+    margin-top: 1.5rem;
+
+    @media (min-width: 1023px) {
+      display: flex;
+
+    }
+
+  }
+
 }

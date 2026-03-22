@@ -1,0 +1,65 @@
+@use "../../../styles/scss/variables" as v;
+
+.filter-header {
+  display: none;
+  background-color: v.$tui-light-blue;
+  border-radius: 3rem 3rem 0 0;
+  padding: 1.5rem;
+  max-width: 117rem;
+  margin: 0 auto;
+
+  @media (min-width: 1023px) {
+    display: flex;
+  }
+
+
+  &__container {
+    max-width: 116rem;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  &__list {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 3rem;
+    padding: 0;
+    margin: 0;
+
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    text-decoration: none;
+    color: v.$tui-dark-blue;
+    font-size: 1.4rem;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: color 0.2s;
+
+    &--red {
+      color: v.$tui-red;
+    }
+
+    &:hover {
+      color: v.$tui-dark-blue, 15%;
+    }
+  }
+
+  &__icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  &__item {
+    &:nth-last-child(1) {
+      @media (max-width: 1200px) { display: none; }
+    }
+    &:nth-last-child(2) {
+      @media (max-width: 1100px) { display: none; }
+    }
+  }
+}
